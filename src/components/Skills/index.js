@@ -31,17 +31,18 @@ const Skills = () => {
             <br />
           </h1>
           <p>
-            I have a strong foundation in both development and operations, with
-            a focus on creating seamless, efficient systems. My experience
-            includes automating deployment processes, designing scalable
-            applications, and working with cloud technologies to deliver
-            reliable solutions.
+            I have built a strong backend-focused foundation utilizing the Java &amp; Spring 
+            Boot ecosystem to develop enterprise-grade microservices and event-driven architectures. 
+            My technical capability includes managing complex, high-volume transactions with efficient 
+            database design, implementing multi-DB structures (MongoDB, Oracle, MySQL, Redis), 
+            and leveraging messaging systems like RabbitMQ and JMS.
           </p>
           <p>
-            My skill set spans across DevOps, machine learning, full-stack
-            development, and cloud infrastructure. I’m committed to staying
-            updated with the latest advancements and continually refining my
-            expertise to tackle complex challenges effectively.
+            My experience also extends to deploying highly scalable architectures on AWS, 
+            orchestrating APIs via AWS API Gateway, establishing monitoring solutions with CloudWatch, 
+            and containerizing distributed applications using Docker and Kubernetes. Additionally, I focus on 
+            implementing rigorous API security protocols, including AES-256 encryption, SSL/TLS, 
+            JWT, and enforcing compliance architectures matching RBI and PCI-DSS requirements.
           </p>
         </div>
 

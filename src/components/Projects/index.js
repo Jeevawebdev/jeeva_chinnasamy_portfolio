@@ -11,38 +11,38 @@ import './index.scss'
 const projects = [
   {
     id: 1,
-    title: 'Real-time Notification System',
-    description: 'Built a comprehensive real-time notification module using Django and MongoDB with end-to-end encryption for secure delivery of critical alerts.',
-    technologies: ['Django', 'MongoDB', 'WebSocket', 'End-to-End Encryption', 'Python'],
-    category: 'Backend Development',
+    title: 'IPPOSHIELD - Multi-Microservice SaaS Monitoring Platform',
+    description: 'Architected and developed a 5-microservice SaaS ecosystem (Admin, Client, Third-party, Security, Services-Core) designed for high-volume REST API processing and secure orchestration.',
+    technologies: ['AWS API Gateway', 'RabbitMQ', 'MongoDB', 'REST APIs', 'Spring Boot', 'Swagger/OpenAPI'],
+    category: 'Microservices & SaaS',
     status: 'Completed',
     year: '2024',
-    company: 'Mak Design Private Limited',
+    company: 'Ippopay',
     features: [
-      'Real-time delivery of notifications',
-      'End-to-end encryption for security',
-      'Scalable MongoDB backend',
-      'WebSocket integration for instant updates'
+      'Established API Gateway as a central orchestration layer with request throttling, caching, and unified APIs',
+      'Engineered custom rule engine evaluating metrics with boolean operators (AND, OR, NOT) and real-time alerts',
+      'Deployed 4-database architecture (Admin, Client, Services, and Shared MongoDB) for isolation and scaling',
+      'Authored Swagger/OpenAPI documentation enabling automatic client-side code generation'
     ],
-    images: [], // Provision for multiple images
-    githubUrl: null, // Private project
-    liveUrl: null, // Private project
+    images: [],
+    githubUrl: null,
+    liveUrl: null,
     isPrivate: true
   },
   {
     id: 2,
-    title: 'Performance Analytics Framework',
-    description: 'Created a comprehensive framework for tracking performance analytics including loading times and click event response times for map libraries, connected to a React frontend.',
-    technologies: ['JavaScript', 'React', 'Performance API', 'Data Visualization', 'Analytics'],
-    category: 'Frontend Development',
+    title: 'ARM - Automated Reconciliation Module',
+    description: 'Devised and deployed a highly secure enterprise finance matching tool supporting automated multi-way transaction matching across banks, networks, and payment processors.',
+    technologies: ['Spring Boot', 'Oracle Database', 'Rule Engine', 'SFTP', 'HTTPS', 'XML/CSV/XLS Processing'],
+    category: 'Enterprise Finance',
     status: 'Completed',
     year: '2024',
-    company: 'Mak Design Private Limited',
+    company: 'Ippopay',
     features: [
-      'Real-time performance monitoring',
-      'Map library performance comparison',
-      'React-based dashboard',
-      'Interactive data visualization'
+      'Devised a sophisticated 4-way matching workflow across banks, payment processors, and networks',
+      'Constructed a configuration-driven data mapping module supporting CSV, XLS, and XML data fields',
+      'Facilitated automated import flows across secure SFTP, email, and HTTPS channels',
+      'Formulated exception management workflows with manual override capabilities and complete audit trails'
     ],
     images: [],
     githubUrl: null,
@@ -51,118 +51,18 @@ const projects = [
   },
   {
     id: 3,
-    title: 'Heavy-Gas Dispersion Model',
-    description: 'Engineered a sophisticated heavy-gas dispersion model with 92% predictive accuracy, enhancing hazard prediction capabilities for safety teams.',
-    technologies: ['Java', 'Mathematical Modeling', 'Algorithm Design', 'Safety Systems'],
-    category: 'Scientific Computing',
+    title: 'TMB Statement Generation System',
+    description: 'Designed a high-throughput, distributed batch processing engine focused on parallel, asynchronous document generation and real-time stream data processing.',
+    technologies: ['RabbitMQ', 'Redis', 'Apache Spark', 'Akka Streams', 'Spring Scheduler', 'Thymeleaf', 'PDFBox'],
+    category: 'Batch Processing',
     status: 'Completed',
-    year: '2023',
-    company: 'DRDO',
+    year: '2024',
+    company: 'Ippopay',
     features: [
-      '92% predictive accuracy',
-      'Advanced mathematical modeling',
-      'Safety team integration',
-      'Real-time hazard prediction'
-    ],
-    images: [],
-    githubUrl: null,
-    liveUrl: null,
-    isPrivate: true
-  },
-  {
-    id: 4,
-    title: 'Java Swing GUI Application',
-    description: 'Designed and implemented a user-friendly Java Swing GUI validated through usability testing to streamline end-user interactions.',
-    technologies: ['Java', 'Swing', 'GUI Design', 'Usability Testing', 'UX/UI'],
-    category: 'Desktop Application',
-    status: 'Completed',
-    year: '2023',
-    company: 'DRDO',
-    features: [
-      'Intuitive user interface',
-      'Validated through usability testing',
-      'Streamlined user interactions',
-      'Cross-platform compatibility'
-    ],
-    images: [],
-    githubUrl: null,
-    liveUrl: null,
-    isPrivate: true
-  },
-  {
-    id: 5,
-    title: '2D Data Visualization Tool',
-    description: 'Developed a Python-based 2D plotting tool backed by Flask API for enhanced data visualization and improved decision-making clarity.',
-    technologies: ['Python', 'Flask', 'Data Visualization', 'API Development', 'Charts'],
-    category: 'Data Visualization',
-    status: 'Completed',
-    year: '2023',
-    company: 'DRDO',
-    features: [
-      'Interactive 2D plotting',
-      'Flask API backend',
-      'Real-time data processing',
-      'Decision-making insights'
-    ],
-    images: [],
-    githubUrl: null,
-    liveUrl: null,
-    isPrivate: true
-  },
-  {
-    id: 6,
-    title: 'IPFS Trading Platform Engine',
-    description: 'Redesigned trading platform core engine with IPFS Merkle DAG and pub-sub system, reducing transaction times by 70%.',
-    technologies: ['Node.js', 'Express.js', 'IPFS', 'Merkle DAG', 'Blockchain', 'Pub-Sub'],
-    category: 'Blockchain Development',
-    status: 'Completed',
-    year: '2023',
-    company: 'Verified Network',
-    features: [
-      '70% reduction in transaction times',
-      'IPFS Merkle DAG implementation',
-      'Pub-sub messaging system',
-      'Enhanced marketplace efficiency'
-    ],
-    images: [],
-    githubUrl: null,
-    liveUrl: null,
-    isPrivate: true
-  },
-  {
-    id: 7,
-    title: 'Automated CI/CD Pipeline',
-    description: 'Engineered comprehensive CI/CD pipeline using GitHub Actions and AWS CodeDeploy for fully automated deployments.',
-    technologies: ['GitHub Actions', 'AWS CodeDeploy', 'DevOps', 'Automation', 'Cloud'],
-    category: 'DevOps',
-    status: 'Completed',
-    year: '2023',
-    company: 'Verified Network',
-    features: [
-      'Fully automated deployments',
-      'GitHub Actions integration',
-      'AWS CodeDeploy implementation',
-      'Accelerated release cycles'
-    ],
-    images: [],
-    githubUrl: null,
-    liveUrl: null,
-    isPrivate: true
-  },
-  {
-    id: 8,
-    title: 'Social Media Platform',
-    description: 'Developed a scalable social media platform with WebSocket-based voice/video calling, serving 10,000+ active users.',
-    technologies: ['Node.js', 'Express.js', 'Next.js', 'MongoDB', 'WebSocket', 'WebRTC'],
-    category: 'Full Stack Development',
-    status: 'Completed',
-    year: '2022',
-    company: 'Metarootz',
-    features: [
-      '10,000+ active users',
-      'WebSocket voice/video calling',
-      'Scalable architecture',
-      'Real-time communication'
+      'Architected a distributed batch processing engine handling high-volume queries with Spring Scheduler',
+      'Provisioned a RabbitMQ infrastructure with 9 queues and 3 exchanges for parallel generation patterns',
+      'Pioneered a robust distributed retry engine featuring exponential backoff and Dead Letter Queues (DLQ)',
+      'Streamlined an encrypted PDF (AES-256) document pipeline using Thymeleaf templates and PDFBox API'
     ],
     images: [],
     githubUrl: null,
@@ -203,9 +103,8 @@ const Projects = () => {
             />
           </h1>
           <p>
-            A showcase of my technical projects spanning various domains including
-            backend development, data visualization, blockchain, and DevOps. Each project
-            represents a solution to real-world challenges.
+            A showcase of production-level technical implementations spanning microservices design,
+            high-performance batch processing pipelines, and enterprise financial reconciliation systems.
           </p>
           
           {/* Category Filter */}
@@ -283,7 +182,7 @@ const Projects = () => {
                     {project.isPrivate && (
                       <span className="private-indicator">
                         <FontAwesomeIcon icon={faCode} />
-                        <span>Private Project</span>
+                        <span>Enterprise Project</span>
                       </span>
                     )}
                   </div>

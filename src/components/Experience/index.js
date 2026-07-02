@@ -10,51 +10,18 @@ import './index.scss'
 const workExperience = [
   {
     id: 1,
-    company: 'Mak Design Private Limited',
-    companyUrl: 'https://www.makdesign.in/',
-    position: 'Software Development Engineer',
+    company: 'Ippopay',
+    companyUrl: 'https://www.ippopay.com/',
+    position: 'Application Developer',
     duration: 'May 2024 – Present',
-    location: 'Mumbai, Maharashtra (Remote)',
+    location: 'Chennai, India',
     achievements: [
-      'Built a real-time notification module using Django and MongoDB, secured by end-to-end encryption, ensuring timely and confidential delivery of critical alerts to end-users.',
-      'Created a framework for performance analytics loading time, click event response time for maps rendered by different libraries using JavaScript and connected it to a React frontend.'
-    ]
-  },
-  {
-    id: 2,
-    company: 'Defence Research and Development Organisation (DRDO)',
-    companyUrl: 'https://www.drdo.gov.in/drdo/',
-    position: 'Software Development Engineer',
-    duration: 'May 2023 – May 2024',
-    location: 'Gwalior, Madhya Pradesh (Hybrid)',
-    achievements: [
-      'Engineered a heavy-gas dispersion model (Java), with 92% predictive accuracy, enhancing hazard prediction capabilities for safety teams.',
-      'Designed and implemented a Java Swing GUI, validated through improved usability testing, to streamline and simplify end-user interactions.',
-      'Developed a 2D plotting tool in Python backed by a Flask API, enabling data visualization that improved decision-making clarity among project stakeholders.'
-    ]
-  },
-  {
-    id: 3,
-    company: 'Verified Network',
-    companyUrl: 'https://www.verified.network/',
-    position: 'DevOps Engineer — Contract',
-    duration: 'February 2023 — May 2023',
-    location: 'Switzerland (Remote)',
-    achievements: [
-      'Redesigned the trading platform\'s core engine by implementing an order-matching system using IPFS Merkle DAG and IPFS pub-sub on a Node.js/Express.js server, reducing transaction times by 70% and increasing marketplace efficiency.',
-      'Achieved 90% test coverage by architecting comprehensive test suites with Chai and Mocha, ensuring robust code quality and reliability.',
-      'Engineered the CI/CD pipeline (GitHub Actions and AWS CodeDeploy) resulting in fully automated deployments and accelerating release cycles.'
-    ]
-  },
-  {
-    id: 4,
-    company: 'Metarootz',
-    companyUrl: 'https://www.metarootz.io/',
-    position: 'Software Development Engineer — Contract',
-    duration: 'December 2022 — February 2023',
-    location: 'Dubai, UAE (Remote)',
-    achievements: [
-      'Developed a social media platform using Node.js/Express.js, Next.js, and MongoDB, scaled it to 10,000+ active users, and integrated WebSocket-based voice/video calling to boost user engagement and interaction.'
+      'Spearheaded IPPOSHIELD as a 5-microservice ecosystem (Admin, Client, Third-party, Security, Services-Core) with independent DB instances and shared MongoDB configuration layer.',
+      'Orchestrated Amazon API Gateway layer exposing services via centralized REST endpoints with request validation, authentication, and response transformation.',
+      'Integrated AWS CloudWatch for monitoring latency and request counts with configurable automated alarms.',
+      'Optimized Oracle queries using DB Links and indexing to handle high transaction volumes efficiently.',
+      'Containerized microservices using Docker and deployed via Kubernetes manifests for high availability.',
+      'Enforced RBI and PCI-DSS compliance with encryption (AES-256), audit trails, and access controls.'
     ]
   }
 ]
@@ -82,9 +49,8 @@ const Experience = () => {
             />
           </h1>
           <p>
-            My professional journey spans across various industries and technologies,
-            from defense systems to trading platforms and social media applications.
-            Each role has contributed to my growth as a versatile software engineer.
+            My professional journey is focused on backend engineering and microservices 
+            development, specializing in designing secure, scalable payment and fintech solutions.
           </p>
         </div>
 

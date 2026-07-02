@@ -5,9 +5,9 @@ import {
   faAws,
   faDocker,
   faGitAlt,
-  faGolang,
-  faJsSquare,
-  faPython,
+  faGithub,
+  faJava,
+  faLinux,
 } from '@fortawesome/free-brands-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import Loader from 'react-loaders'
@@ -39,36 +39,37 @@ const About = () => {
             />
           </h1>
           <p>
-            I’m a DevOps and Full Stack Engineer with over 2 years of
-            experience, specializing in automating workflows, optimizing CI/CD
-            pipelines, and deploying intelligent systems. My expertise spans
-            across DevOps, full-stack, blockchain development, and aritificial
-            intelligence, with a strong foundation in security.
+            I’m a Backend Engineer with 1 year of hands-on experience building
+            enterprise-grade fintech platforms and distributed microservices on
+            AWS. I specialize in Java and the Spring Boot ecosystem, AWS API
+            Gateway orchestration, and implementing high-throughput message broker 
+            systems.
           </p>
           <p>
-            I’m passionate about solving real-world problems through innovative
-            technology and continuously learning to stay ahead of industry
-            trends. Whether it's streamlining infrastructure or building
-            scalable applications, I bring a holistic approach to every project.
+            My experience extends to designing multi-database architectures, 
+            configuring automated monitoring with AWS CloudWatch, and containerizing 
+            services using Docker and Kubernetes. I focus on building highly secure, 
+            performant systems that adhere to industry compliance standards like RBI 
+            and PCI-DSS.
           </p>
         </div>
 
         <div className="stage-cube-cont">
           <div className="cubespinner">
             <div className="face1">
-              <FontAwesomeIcon icon={faPython} color="#4B8BBE" />
+              <FontAwesomeIcon icon={faJava} color="#ED8B00" />
             </div>
             <div className="face2">
-              <FontAwesomeIcon icon={faAws} color="#F06529" />
+              <FontAwesomeIcon icon={faAws} color="#FF9900" />
             </div>
             <div className="face3">
-              <FontAwesomeIcon icon={faDocker} color="#28A4D9" />
+              <FontAwesomeIcon icon={faDocker} color="#2496ED" />
             </div>
             <div className="face4">
-              <FontAwesomeIcon icon={faGolang} color="#5ED4F4" />
+              <FontAwesomeIcon icon={faLinux} color="#FCC624" />
             </div>
             <div className="face5">
-              <FontAwesomeIcon icon={faJsSquare} color="#EFD81D" />
+              <FontAwesomeIcon icon={faGithub} color="#181717" />
             </div>
             <div className="face6">
               <FontAwesomeIcon icon={faGitAlt} color="#EC4D28" />

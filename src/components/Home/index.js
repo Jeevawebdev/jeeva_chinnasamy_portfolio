@@ -7,14 +7,13 @@ import Logo from './Logo'
 import LogoTitle from '../../assets/images/logo-s.png'
 import AnimatedLetters from '../AnimatedLetters'
 import './index.scss'
-import styles from './index.scss'
 
 const Home = () => {
   const [letterClass, setLetterClass] = useState('text-animate')
 
-  const nameArray = 'udip'.split('')
-  const jobArray = 'Software Engineer'.split('')
-  const interestArray = 'FullStack | DevOps '.split('')
+  const nameArray = 'Jeeva Chinnasamy'.split('')
+  const jobArray = 'Full-Stack Developer'.split('')
+  const interestArray = 'Java & SpringBoot Developer , AWS Specialist'.split('')
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -33,7 +32,8 @@ const Home = () => {
             <br />
             <span className={`${letterClass} _13`}>I</span>
             <span className={`${letterClass} _14`}>'m</span>
-            <img src={LogoTitle} alt="Sudip Banerjee" />
+                                  <span className={`${letterClass} _14`}>   </span>
+
             <AnimatedLetters
               letterClass={letterClass}
               strArray={nameArray}
@@ -43,18 +43,17 @@ const Home = () => {
             <AnimatedLetters
               letterClass={letterClass}
               strArray={jobArray}
-              idx={22}
+              idx={19}
             />
             <br />
             <AnimatedLetters
               letterClass={letterClass}
               strArray={interestArray}
-              idx={22}
+              idx={35}
             />
           </h1>
           <h2>
-            Streamlining Workflows | Deploying Intelligent Systems | Building
-            Scalable Applications
+            Designing Distributed Microservices | Cloud Orchestration | Scalable Backend Solutions
           </h2>
           <Link to="/contact" className="flat-button">
             CONTACT ME

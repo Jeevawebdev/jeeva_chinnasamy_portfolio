@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useRef } from 'react'
 
-import emailjs from '@emailjs/browser'
 import { MapContainer, Marker, Popup, TileLayer } from 'react-leaflet'
 import Loader from 'react-loaders'
 import { ClipLoader } from 'react-spinners'
@@ -17,19 +16,30 @@ const Contact = () => {
   const [loading, setLoading] = useState(false)
   const contactArray = 'Contact Me'.split('')
 
+  // Replace this placeholder with the unique ID provided by Formspree
+  const FORMSPREE_ID = 'xjgqpgog'
+
   useEffect(() => {
     setTimeout(() => {
       setLetterClass('text-animate-hover')
     }, 3000)
   }, [])
 
+  const validateEmailFormat = (email) => {
+    const regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/
+    return regex.test(email)
+  }
+
   const sendEmail = async (e) => {
     e.preventDefault()
     setLoading(true)
 
-    const email = form.current.email.value
-    const res = await verifyEmail(email)
-    if (!res) {
+    const emailInput = form.current?.email
+    const email = emailInput ? emailInput.value.trim() : ''
+    
+    const isValidEmail = emailInput?.checkValidity() && validateEmailFormat(email)
+    
+    if (!isValidEmail) {
       setLoading(false)
       toast.error('Please enter a valid email address', {
         position: 'bottom-center',
@@ -44,78 +54,54 @@ const Contact = () => {
       return
     }
 
-    let fullName = form.current.name.value
-    let subject = form.current.subject.value
-    let message = form.current.message.value
+    const fullName = form.current.name.value
+    const subject = form.current.subject.value
+    const message = form.current.message.value
 
-    let firstName = fullName.split(' ')[0]
-    firstName =
-      firstName.charAt(0).toUpperCase() + firstName.slice(1).toLowerCase()
-
-    const templateParams = {
-      firstname: firstName,
-      name: fullName,
-      subject: subject,
-      message: message,
-      email: email,
-    }
-
-    emailjs
-      .send(
-        process.env.REACT_APP_EMIAL_SERVICE_ID,
-        process.env.REACT_APP_TEMPLATE_ID,
-        templateParams,
-        process.env.REACT_APP_PUBLIC_KEY
-      )
-      .then(
-        () => {
-          toast.success('Message successfully sent!', {
-            position: 'bottom-center',
-            autoClose: 3500,
-            hideProgressBar: false,
-            closeOnClick: true,
-            pauseOnHover: true,
-            draggable: true,
-            progress: undefined,
-            theme: 'dark',
-          })
-          const timeout = setTimeout(() => {
-            form.current.reset()
-            setLoading(false)
-          }, 3800)
-
-          return () => clearTimeout(timeout)
-        },
-        () => {
-          setLoading(false)
-          toast.error('Failed to send the message, please try again', {
-            position: 'bottom-center',
-            autoClose: 3500,
-            hideProgressBar: false,
-            closeOnClick: true,
-            pauseOnHover: true,
-            draggable: true,
-            progress: undefined,
-            theme: 'dark',
-          })
-        }
-      )
-  }
-
-  const verifyEmail = async (email) => {
-    let res = await fetch(
-      `https://mailok-email-validation.p.rapidapi.com/verify?email=${email}`,
-      {
-        method: 'GET',
+    try {
+      const response = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+        method: 'POST',
         headers: {
-          'x-rapidapi-host': process.env.REACT_APP_RAPIDAPI_HOST,
-          'x-rapidapi-key': process.env.REACT_APP_RAPIDAPI_KEY,
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
         },
-      }
-    )
+        body: JSON.stringify({
+          name: fullName,
+          email: email,
+          subject: subject,
+          message: message
+        })
+      })
 
-    let data = await res.json()
-    return res.status === 200 && data.status === 'valid'
+      if (response.ok) {
+        toast.success('Message successfully sent!', {
+          position: 'bottom-center',
+          autoClose: 3500,
+          hideProgressBar: false,
+          closeOnClick: true,
+          pauseOnHover: true,
+          draggable: true,
+          progress: undefined,
+          theme: 'dark',
+        })
+        form.current.reset()
+      } else {
+        throw new Error('Formspree submission failed')
+      }
+    } catch (error) {
+      toast.error('Failed to send the message, please try again', {
+        position: 'bottom-center',
+        autoClose: 3500,
+        hideProgressBar: false,
+        closeOnClick: true,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+        theme: 'dark',
+      })
+    } finally {
+      setLoading(false)
+    }
   }
 
   return (
@@ -130,9 +116,8 @@ const Contact = () => {
             />
           </h1>
           <p>
-            I’m open to new opportunities and collaborations! If you’re looking
-            for someone who can bring fresh ideas and deliver impactful results,
-            let’s get in touch!
+            I am open to new professional opportunities, project collaborations, and discussions
+            around backend architectures or distributed systems. Feel free to reach out using the form below.
           </p>
 
           <div className="contact-form">
@@ -180,18 +165,18 @@ const Contact = () => {
         </div>
         <div className="map-wrap">
           <div className="info-map">
-            Sudip Banerjee
+            Jeeva
             <br />
-            Kolkata, <br />
-            West Bengal, <br />
+            Chennai, <br />
+            Tamil Nadu, <br />
             India
             <br />
           </div>
-          <MapContainer center={[22.56263, 88.36304]} zoom={13}>
+          <MapContainer center={[13.0827, 80.2707]} zoom={11}>
             <TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" />
-            <Marker position={[22.56263, 88.36304]}>
+            <Marker position={[13.0827, 80.2707]}>
               <Popup>
-                Sudip lives here, come over for a cup of coffee :{')'}
+                Jeeva is located here. Let's connect!
               </Popup>
             </Marker>
           </MapContainer>
